@@ -3,7 +3,7 @@
   "followers": 0,
   "prs": 5,
   "prs_merged": 2,
-  "stars": 1,
+  "stars": 2,
   "forks": 0,
   "repos": 23,
   "repo_stars": {
@@ -27,7 +27,7 @@
     "qttablecreator": 0,
     "unity_tools": 0,
     "crawl4ai-claude-skill": 0,
-    "max2tg-forwarder": 0,
+    "max2tg-forwarder": 1,
     "LiquidRing": 0,
     "quadmotion": 0
   },
